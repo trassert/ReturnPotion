@@ -36,7 +36,7 @@ public class PlayerConsumeListener implements Listener {
         EquipmentSlot hand = event.getHand();
         int slot = (hand == EquipmentSlot.HAND)
                 ? player.getInventory().getHeldItemSlot()
-                : 40; // offhand slot
+                : 40;
 
         player.getScheduler().run(plugin, task -> {
             playerInteractListener.performRecallTeleport(player);
